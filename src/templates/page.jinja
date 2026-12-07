@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}{% endblock %}</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/style.css">
     {% block head %}{% endblock %}
 </head>
 <body>
@@ -13,6 +13,7 @@
     </nav>
     <main>
         <marquee scrollamount="15">
+            {% block marquee %}
             <span>the moon is cheese</span>
             <span>make the internet fun again</span>
             <span>minimalism is cringe</span>
@@ -20,6 +21,7 @@
             <span>our web framework: python + makefile</span>
             <span>why is &lt;marquee&gt; deprecated</span>
             <span>i want macromedia flash</span>
+            <span>praise the big rat</span>
             <span>best viewed in netscape navigator</span>
             <span>ai is a bubble</span>
             <span>javascript is hype</span>
@@ -30,6 +32,7 @@
             <span>whos responsive, i never knew him</span>
             <span>you are too woke</span>
             <span>whats a web 3</span>
+            {% endblock %}
         </marquee>
         <h1 class="title">
             goobers.men
