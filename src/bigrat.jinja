@@ -1,4 +1,10 @@
 {% extends "templates/page.jinja" %}
+{% block marquee %}
+    {% for i in range(25) %}
+        <span>you shall praise the bigrat</span>
+    {% endfor %}
+{% endblock %}
+
 {% block content %}
 
 <img src="/bigrat.jpg" alt="big rat">
