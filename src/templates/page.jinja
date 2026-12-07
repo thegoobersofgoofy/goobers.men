@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}{% endblock %}</title>
+    <title>{% block title %}goobers.men{% endblock %}</title>
     <link rel="stylesheet" href="/style.css">
     {% block head %}{% endblock %}
 </head>
@@ -13,7 +13,9 @@
         <a href="https://github.com/thegoobersofgoofy" target="_blank">github</a>
     </nav>
     <main>
-        <marquee scrollamount="15">
+        <div class="marquee">
+            <div class="marquee-track">
+            <div class="marquee-content">
             {% block marquee %}
             <span>the moon is cheese</span>
             <span>make the internet fun again</span>
@@ -34,7 +36,10 @@
             <span>you are too woke</span>
             <span>whats a web 3</span>
             {% endblock %}
-        </marquee>
+            </div>
+            <div class="marquee-content" aria-hidden="true">{{ self.marquee() }}</div>
+            </div>
+        </div>
         <h1 class="title">
             goobers.men
         </h1>

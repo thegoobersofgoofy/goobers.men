@@ -18,12 +18,33 @@ nav {
     }
 }
 
-marquee {
-    display: flex;
+.marquee {
+    overflow: hidden;
+    white-space: nowrap;
+}
 
-    span:not(:first-child)::before {
-        content: " - ";
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee-scroll 30s linear infinite;
+}
+
+.marquee-content {
+    display: flex;
+    flex-shrink: 0;
+    
+    span::after {
+        content: "\00a0-\00a0";
     }
+}
+
+@keyframes marquee-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee-track { animation-play-state: paused; }
 }
 
 a, a:visited {
