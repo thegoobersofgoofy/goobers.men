@@ -1,0 +1,29 @@
+:root {
+    background: #4f4;
+    font-family: "Comic Sans MS", serif;
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+nav {
+    width: 100%;
+    background: #ff4;
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    justify-content: center;
+}
+
+marquee {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+
+    span:not(:first-child)::before {
+        content: " - ";
+    }
+}
+
+.title {
+    font-size: 64px;
+}
