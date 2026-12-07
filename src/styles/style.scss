@@ -12,6 +12,10 @@ nav {
     flex-direction: row;
     gap: 12px;
     justify-content: center;
+
+    > a {
+        text-decoration: none !important;
+    }
 }
 
 marquee {
@@ -20,6 +24,10 @@ marquee {
     span:not(:first-child)::before {
         content: " - ";
     }
+}
+
+a, a:visited {
+    color: #00f;
 }
 
 .title {
