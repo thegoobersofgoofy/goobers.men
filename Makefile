@@ -88,6 +88,7 @@ run: all
 dev: all
 	$(PYTHON) -c "from livereload import Server; \
 	s = Server(); \
+	s.setHeader('Cache-Control', 'no-store'); \
 	s.watch('src', 'make'); \
 	s.watch('static', 'make'); \
 	s.watch('Makefile', 'make'); \
