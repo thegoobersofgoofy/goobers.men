@@ -14,34 +14,34 @@
         <a href="/blog">blog</a>
         <a href="https://github.com/thegoobersofgoofy" target="_blank">github</a>
     </nav>
-    <main>
-        <div class="marquee">
-            <div class="marquee-track">
-                <div class="marquee-content">
-                    {% block marquee %}
-                    <span>the moon is cheese</span>
-                    <span>make the internet fun again</span>
-                    <span>minimalism is cringe</span>
-                    <span>too much javascript</span>
-                    <span>our web framework: python + makefile</span>
-                    <span>why is &lt;marquee&gt; deprecated</span>
-                    <span>i want macromedia flash</span>
-                    <span>praise the big rat</span>
-                    <span>best viewed in netscape navigator</span>
-                    <span>ai is a bubble</span>
-                    <span>javascript is hype</span>
-                    <span>give me java applets</span>
-                    <span>what security</span>
-                    <span>microslop owns you: liberate yourself with linux</span>
-                    <span>praise the bigrat</span>
-                    <span>whos responsive, i never knew him</span>
-                    <span>you are too woke</span>
-                    <span>whats a web 3</span>
-                    {% endblock %}
-                </div>
-                <div class="marquee-content" aria-hidden="true">{{ self.marquee() }}</div>
+    <div class="marquee">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                {% block marquee %}
+                <span>the moon is cheese</span>
+                <span>make the internet fun again</span>
+                <span>minimalism is cringe</span>
+                <span>too much javascript</span>
+                <span>our web framework: python + makefile</span>
+                <span>why is &lt;marquee&gt; deprecated</span>
+                <span>i want macromedia flash</span>
+                <span>best viewed in netscape navigator</span>
+                <span>ai is a bubble</span>
+                <span>javascript is hype</span>
+                <span>give me java applets</span>
+                <span>what security</span>
+                <span>microslop owns you: liberate yourself with linux</span>
+                <span><a href="/bigrat" style="color:#000;text-decoration:none;">praise the big rat</a></span>
+                <span>whos responsive, i never knew him</span>
+                <span>you are too woke</span>
+                <span>whats a web 3</span>
+                {% endblock %}
             </div>
+            <div class="marquee-content" aria-hidden="true">{{ self.marquee() }}</div>
         </div>
+    </div>
+    
+    <main>
         {% block content %}{% endblock %}
     </main>
 </body>

@@ -1,6 +1,6 @@
 :root {
     background: #ff0;
-    font-family: "Comic Sans MS", serif;
+    font-family: "Comic Sans MS", "Comic Neue", serif;
     text-align: center;
     font-size: 1.3rem;
 }
@@ -21,6 +21,11 @@ nav {
         text-decoration: none;
         color: #fff !important;
     }
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
 }
 
 .marquee {
@@ -76,5 +81,4 @@ a, a:visited {
 
 .post {
     text-align: left;
-    margin: 24px;
 }
