@@ -1,3 +1,4 @@
 jinja-cli==1.2.2
 livereload==2.7.1
 libsass==0.23.0
+markdown==3.11.4

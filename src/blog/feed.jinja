@@ -1,0 +1,19 @@
+{%- set site = "https://goobers.men" -%}
+{%- set sorted_posts = posts | sort(attribute="date", reverse=true) -%}
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <title>goobers.men</title>
+    <id>{{ site }}/blog/</id>
+    <link href="{{ site }}/blog/"/>
+    <link rel="self" href="{{ site }}/blog/feed.xml"/>
+    <updated>{{ (sorted_posts[0].date | string | replace("/", "-") if sorted_posts else "1970-01-01") }}T00:00:00Z</updated>
+    {% for p in sorted_posts %}
+        <entry>
+            <title>{{ (p.title or p.stem) | e }}</title>
+            <id>{{ site }}{{ p.url }}</id>
+            <link href="{{ site }}{{ p.url }}"/>
+            <updated>{{ p.date | string | replace("/", "-") }}T00:00:00Z</updated>
+            <author><name>{{ (p.author or "goobers.men") | e }}</name></author>
+        </entry>
+    {% endfor %}
+</feed>

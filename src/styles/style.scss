@@ -5,16 +5,21 @@
     font-size: 1.3rem;
 }
 
+body {
+    margin: 0;
+}
+
 nav {
-    width: 100%;
     background: #f0f;
     display: flex;
     flex-direction: row;
     gap: 12px;
     justify-content: center;
+    padding: 4px;
 
-    > a {
-        text-decoration: none !important;
+    a {
+        text-decoration: none;
+        color: #fff !important;
     }
 }
 
@@ -53,4 +58,23 @@ a, a:visited {
 
 .title {
     font-size: 52px;
+}
+
+.post-list {
+    max-width: 512px;
+    margin: auto;
+    text-align: left;
+
+    a {
+        text-decoration: none;
+    }
+}
+
+.bigrat {
+    max-width: 100%;
+}
+
+.post {
+    text-align: left;
+    margin: 24px;
 }
